@@ -5,6 +5,7 @@
 |  |
 | ------- |
 | [0048-rotate-image](https://github.com/AnujTiwari940/leetcode/tree/master/0048-rotate-image) |
+| [0051-n-queens](https://github.com/AnujTiwari940/leetcode/tree/master/0051-n-queens) |
 | [0054-spiral-matrix](https://github.com/AnujTiwari940/leetcode/tree/master/0054-spiral-matrix) |
 | [0063-unique-paths-ii](https://github.com/AnujTiwari940/leetcode/tree/master/0063-unique-paths-ii) |
 | [0064-minimum-path-sum](https://github.com/AnujTiwari940/leetcode/tree/master/0064-minimum-path-sum) |
@@ -154,6 +155,7 @@
 |  |
 | ------- |
 | [0022-generate-parentheses](https://github.com/AnujTiwari940/leetcode/tree/master/0022-generate-parentheses) |
+| [0051-n-queens](https://github.com/AnujTiwari940/leetcode/tree/master/0051-n-queens) |
 | [0078-subsets](https://github.com/AnujTiwari940/leetcode/tree/master/0078-subsets) |
 | [0494-target-sum](https://github.com/AnujTiwari940/leetcode/tree/master/0494-target-sum) |
 ## Greedy
@@ -380,4 +382,8 @@
 |  |
 | ------- |
 | [0300-longest-increasing-subsequence](https://github.com/AnujTiwari940/leetcode/tree/master/0300-longest-increasing-subsequence) |
+## Algorithm X
+|  |
+| ------- |
+| [0051-n-queens](https://github.com/AnujTiwari940/leetcode/tree/master/0051-n-queens) |
 <!---LeetCode Topics End-->
