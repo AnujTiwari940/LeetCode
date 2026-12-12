@@ -30,6 +30,7 @@
 | [1046-last-stone-weight](https://github.com/AnujTiwari940/leetcode/tree/master/1046-last-stone-weight) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AnujTiwari940/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AnujTiwari940/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2596-check-knight-tour-configuration](https://github.com/AnujTiwari940/leetcode/tree/master/2596-check-knight-tour-configuration) |
 | [3731-find-missing-elements](https://github.com/AnujTiwari940/leetcode/tree/master/3731-find-missing-elements) |
 ## Two Pointers
 |  |
@@ -172,6 +173,7 @@
 | [0240-search-a-2d-matrix-ii](https://github.com/AnujTiwari940/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/AnujTiwari940/leetcode/tree/master/0867-transpose-matrix) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AnujTiwari940/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
+| [2596-check-knight-tour-configuration](https://github.com/AnujTiwari940/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Simulation
 |  |
 | ------- |
@@ -179,6 +181,7 @@
 | [0682-baseball-game](https://github.com/AnujTiwari940/leetcode/tree/master/0682-baseball-game) |
 | [0867-transpose-matrix](https://github.com/AnujTiwari940/leetcode/tree/master/0867-transpose-matrix) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AnujTiwari940/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
+| [2596-check-knight-tour-configuration](https://github.com/AnujTiwari940/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Divide and Conquer
 |  |
 | ------- |
@@ -292,6 +295,7 @@
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/AnujTiwari940/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0538-convert-bst-to-greater-tree](https://github.com/AnujTiwari940/leetcode/tree/master/0538-convert-bst-to-greater-tree) |
 | [0938-range-sum-of-bst](https://github.com/AnujTiwari940/leetcode/tree/master/0938-range-sum-of-bst) |
+| [2596-check-knight-tour-configuration](https://github.com/AnujTiwari940/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Tree
 |  |
 | ------- |
@@ -326,6 +330,7 @@
 | [0112-path-sum](https://github.com/AnujTiwari940/leetcode/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/AnujTiwari940/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/AnujTiwari940/leetcode/tree/master/0226-invert-binary-tree) |
+| [2596-check-knight-tour-configuration](https://github.com/AnujTiwari940/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Search Tree
 |  |
 | ------- |
