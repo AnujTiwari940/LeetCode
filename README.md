@@ -294,6 +294,7 @@
 | [0230-kth-smallest-element-in-a-bst](https://github.com/AnujTiwari940/leetcode/tree/master/0230-kth-smallest-element-in-a-bst) |
 | [0235-lowest-common-ancestor-of-a-binary-search-tree](https://github.com/AnujTiwari940/leetcode/tree/master/0235-lowest-common-ancestor-of-a-binary-search-tree) |
 | [0538-convert-bst-to-greater-tree](https://github.com/AnujTiwari940/leetcode/tree/master/0538-convert-bst-to-greater-tree) |
+| [0547-number-of-provinces](https://github.com/AnujTiwari940/leetcode/tree/master/0547-number-of-provinces) |
 | [0938-range-sum-of-bst](https://github.com/AnujTiwari940/leetcode/tree/master/0938-range-sum-of-bst) |
 | [2596-check-knight-tour-configuration](https://github.com/AnujTiwari940/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Tree
@@ -330,6 +331,7 @@
 | [0112-path-sum](https://github.com/AnujTiwari940/leetcode/tree/master/0112-path-sum) |
 | [0199-binary-tree-right-side-view](https://github.com/AnujTiwari940/leetcode/tree/master/0199-binary-tree-right-side-view) |
 | [0226-invert-binary-tree](https://github.com/AnujTiwari940/leetcode/tree/master/0226-invert-binary-tree) |
+| [0547-number-of-provinces](https://github.com/AnujTiwari940/leetcode/tree/master/0547-number-of-provinces) |
 | [2596-check-knight-tour-configuration](https://github.com/AnujTiwari940/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Search Tree
 |  |
@@ -391,4 +393,12 @@
 |  |
 | ------- |
 | [0051-n-queens](https://github.com/AnujTiwari940/leetcode/tree/master/0051-n-queens) |
+## Union-Find
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/AnujTiwari940/leetcode/tree/master/0547-number-of-provinces) |
+## Graph Theory
+|  |
+| ------- |
+| [0547-number-of-provinces](https://github.com/AnujTiwari940/leetcode/tree/master/0547-number-of-provinces) |
 <!---LeetCode Topics End-->
