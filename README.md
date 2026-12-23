@@ -28,6 +28,7 @@
 | [0682-baseball-game](https://github.com/AnujTiwari940/leetcode/tree/master/0682-baseball-game) |
 | [0746-min-cost-climbing-stairs](https://github.com/AnujTiwari940/leetcode/tree/master/0746-min-cost-climbing-stairs) |
 | [0867-transpose-matrix](https://github.com/AnujTiwari940/leetcode/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/AnujTiwari940/leetcode/tree/master/0994-rotting-oranges) |
 | [1046-last-stone-weight](https://github.com/AnujTiwari940/leetcode/tree/master/1046-last-stone-weight) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AnujTiwari940/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [1823-find-the-winner-of-the-circular-game](https://github.com/AnujTiwari940/leetcode/tree/master/1823-find-the-winner-of-the-circular-game) |
@@ -174,6 +175,7 @@
 | [0200-number-of-islands](https://github.com/AnujTiwari940/leetcode/tree/master/0200-number-of-islands) |
 | [0240-search-a-2d-matrix-ii](https://github.com/AnujTiwari940/leetcode/tree/master/0240-search-a-2d-matrix-ii) |
 | [0867-transpose-matrix](https://github.com/AnujTiwari940/leetcode/tree/master/0867-transpose-matrix) |
+| [0994-rotting-oranges](https://github.com/AnujTiwari940/leetcode/tree/master/0994-rotting-oranges) |
 | [1277-count-square-submatrices-with-all-ones](https://github.com/AnujTiwari940/leetcode/tree/master/1277-count-square-submatrices-with-all-ones) |
 | [2596-check-knight-tour-configuration](https://github.com/AnujTiwari940/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Simulation
@@ -338,6 +340,7 @@
 | [0226-invert-binary-tree](https://github.com/AnujTiwari940/leetcode/tree/master/0226-invert-binary-tree) |
 | [0547-number-of-provinces](https://github.com/AnujTiwari940/leetcode/tree/master/0547-number-of-provinces) |
 | [0841-keys-and-rooms](https://github.com/AnujTiwari940/leetcode/tree/master/0841-keys-and-rooms) |
+| [0994-rotting-oranges](https://github.com/AnujTiwari940/leetcode/tree/master/0994-rotting-oranges) |
 | [2596-check-knight-tour-configuration](https://github.com/AnujTiwari940/leetcode/tree/master/2596-check-knight-tour-configuration) |
 ## Binary Search Tree
 |  |
